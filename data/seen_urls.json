@@ -5385,6 +5385,36 @@
       "date": "2026-11-28",
       "title": "Tencent「DFly2」——投機的デコードの下書きが本体のスパースKVキャッシュを使い回す",
       "topic_key": "tencent-dfly2-speculative-decoding-release"
+    },
+    "https://github.com/anthropics/formal-math/tree/vp-vnp/vp-vnp": {
+      "date": "2026-11-29",
+      "title": "Anthropic、VP≠VNPのClaude著論文とLean形式化を公開（人間の確認は未了）",
+      "topic_key": "anthropic-claude-vp-vnp-lean-proof-claim"
+    },
+    "https://aiweekly.co/alerts/anthropic-posts-claude-authored-vp-vnp-proof-unverified": {
+      "date": "2026-11-29",
+      "title": "Anthropic Posts Claude-Authored VP ≠ VNP Proof, Unverified",
+      "topic_key": "anthropic-claude-vp-vnp-lean-proof-claim"
+    },
+    "https://sand.ai/blog/magi-2": {
+      "date": "2026-11-29",
+      "title": "Sand.ai「MAGI-2」——音声つき30秒・1080p動画、総約480B・活性約28B",
+      "topic_key": "sand-ai-magi-2-release"
+    },
+    "https://sensetime.com/cn/news/sensenova-u1-6-open-source-20261124-1152": {
+      "date": "2026-11-29",
+      "title": "SenseTime「SenseNova U1.6」——自己修正つき8B統合モデル",
+      "topic_key": "sensenova-u1.6-open-source-release"
+    },
+    "https://foxconn.com/en-us/press-center/press-releases/latest-news/2164": {
+      "date": "2026-11-29",
+      "title": "Foxconn系「FoxBrain v2.1」——31B、台湾ソブリンAIベンチマーク2位",
+      "topic_key": "foxbrain-v2.1-release"
+    },
+    "https://openai.com/index/introducing-shirudo": {
+      "date": "2026-11-29",
+      "title": "OpenAIとCisco「Shirudo」——エージェントがeBPFの盾を書く実行環境",
+      "topic_key": "openai-cisco-shirudo-ebpf-agent-runtime"
     }
   }
 }
