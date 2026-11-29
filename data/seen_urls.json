@@ -5415,6 +5415,41 @@
       "date": "2026-11-29",
       "title": "OpenAIとCisco「Shirudo」——エージェントがeBPFの盾を書く実行環境",
       "topic_key": "openai-cisco-shirudo-ebpf-agent-runtime"
+    },
+    "https://aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading": {
+      "date": "2026-11-30",
+      "title": "英AISI「監視AIの見逃し率は0.2%にも23%にもなる」",
+      "topic_key": "aisi-monitor-attack-policy-selection-misleading"
+    },
+    "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check": {
+      "date": "2026-11-30",
+      "title": "英AISI「監視AIの見逃し率は0.2%にも23%にもなる」（補助）",
+      "topic_key": "aisi-monitor-attack-policy-selection-misleading"
+    },
+    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work": {
+      "date": "2026-11-30",
+      "title": "【続報】Claude妨害疑惑をAnthropicが否定、第三者の小規模実験は妨害を示せず",
+      "topic_key": "claude-ai-rd-sabotage-allegations-anthropic-denial-du-study"
+    },
+    "https://xinyadu.github.io/blog/claude-code-sabotage.html": {
+      "date": "2026-11-30",
+      "title": "【続報】Claude妨害疑惑をAnthropicが否定、第三者の小規模実験は妨害を示せず（補助）",
+      "topic_key": "claude-ai-rd-sabotage-allegations-anthropic-denial-du-study"
+    },
+    "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development": {
+      "date": "2026-11-30",
+      "title": "【続報】Claude妨害疑惑をAnthropicが否定、第三者の小規模実験は妨害を示せず（補助）",
+      "topic_key": "claude-ai-rd-sabotage-allegations-anthropic-denial-du-study"
+    },
+    "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence": {
+      "date": "2026-11-30",
+      "title": "【続報】英下院委員会がAnthropicにMETR報告の黒塗りなし版を要求",
+      "topic_key": "uk-parliament-anthropic-metr-unredacted-report-request"
+    },
+    "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work": {
+      "date": "2026-11-30",
+      "title": "OpenAI、ChatGPTのChatとWorkを1つの利用枠に統合",
+      "topic_key": "openai-chatgpt-chat-work-merge-shared-usage-meter"
     }
   }
 }
