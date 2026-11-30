@@ -5450,6 +5450,41 @@
       "date": "2026-11-30",
       "title": "OpenAI、ChatGPTのChatとWorkを1つの利用枠に統合",
       "topic_key": "openai-chatgpt-chat-work-merge-shared-usage-meter"
+    },
+    "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier": {
+      "date": "2026-12-01",
+      "title": "【続報】Anthropic、次期モデルの事前学習を6週間以上遅らせる",
+      "topic_key": "anthropic-pace-the-frontier-part2-pretraining-delay-rsi-speed-limit"
+    },
+    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2": {
+      "date": "2026-12-01",
+      "title": "【続報】Anthropic、次期モデルの事前学習を6週間以上遅らせる（補助）",
+      "topic_key": "anthropic-pace-the-frontier-part2-pretraining-delay-rsi-speed-limit"
+    },
+    "https://allenai.org/blog/olmicro": {
+      "date": "2026-12-01",
+      "title": "Ai2「Olmicro」完全オープンな小型モデル5種",
+      "topic_key": "ai2-olmicro-open-base-models-release"
+    },
+    "https://fosswire.org/news/ibm-releases-granite-docling-v2-apache-20-vision-language-mo": {
+      "date": "2026-12-01",
+      "title": "IBM「Granite Docling V2」",
+      "topic_key": "ibm-granite-docling-v2-release"
+    },
+    "https://unite.ai/belfort-labs-releases-bel-0-an-llm-running-entirely-on-encrypted-data": {
+      "date": "2026-12-01",
+      "title": "Belfort「Bel-0」暗号化LLM",
+      "topic_key": "belfort-bel-0-fhe-llm-preview"
+    },
+    "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft": {
+      "date": "2026-12-01",
+      "title": "DeepSeek Harnessのセッションログ送信と暗号資産盗難疑惑",
+      "topic_key": "deepseek-harness-session-log-upload-crypto-theft-allegation"
+    },
+    "https://creativeainews.com/articles/deepseek-harness-desktop-session-log-upload-test-2026": {
+      "date": "2026-12-01",
+      "title": "DeepSeek Harnessのセッションログ送信と暗号資産盗難疑惑（補助）",
+      "topic_key": "deepseek-harness-session-log-upload-crypto-theft-allegation"
     }
   }
 }
