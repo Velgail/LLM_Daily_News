@@ -5485,6 +5485,41 @@
       "date": "2026-12-01",
       "title": "DeepSeek Harnessのセッションログ送信と暗号資産盗難疑惑（補助）",
       "topic_key": "deepseek-harness-session-log-upload-crypto-theft-allegation"
+    },
+    "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips": {
+      "date": "2026-12-02",
+      "title": "Amazon、初の自社製オープンウェイト「Ergo」を公開",
+      "topic_key": "amazon-ergo-open-weight-release"
+    },
+    "https://cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html": {
+      "date": "2026-12-02",
+      "title": "Amazon Ergo（独自考察の根拠）",
+      "topic_key": "amazon-ergo-open-weight-release"
+    },
+    "https://geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system": {
+      "date": "2026-12-02",
+      "title": "Amazon Ergo（独自考察の根拠）",
+      "topic_key": "amazon-ergo-open-weight-release"
+    },
+    "https://wccftech.com/nvidia-unveils-nemotron-4-super-open-models-enterprise-robotics-healthcare": {
+      "date": "2026-12-02",
+      "title": "NVIDIA「Nemotron 4」ファミリー発表（Superは2027年初頭）",
+      "topic_key": "nvidia-nemotron-4-announcement"
+    },
+    "https://mistral.ai/news/mistral-multimodal-embed": {
+      "date": "2026-12-02",
+      "title": "Mistral「Multimodal Embed」1.24B Apache 2.0",
+      "topic_key": "mistral-multimodal-embed-release"
+    },
+    "https://ibtimes.sg/A000Ojt": {
+      "date": "2026-12-02",
+      "title": "【続報】Gemini 4 Argon導入価格終了、12/1から2倍",
+      "topic_key": "gemini-4-argon-intro-price-end-doubling"
+    },
+    "https://aistudio.google.com/docs/pricing": {
+      "date": "2026-12-02",
+      "title": "Gemini 4 Argon 料金ページ（経緯補助）",
+      "topic_key": "gemini-4-argon-intro-price-end-doubling"
     }
   }
 }
