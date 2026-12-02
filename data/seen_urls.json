@@ -5520,6 +5520,46 @@
       "date": "2026-12-02",
       "title": "Gemini 4 Argon 料金ページ（経緯補助）",
       "topic_key": "gemini-4-argon-intro-price-end-doubling"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate": {
+      "date": "2026-12-03",
+      "title": "Google「Gemini 4 Live」「Live Translate」",
+      "topic_key": "gemini-4-live-translate-release"
+    },
+    "https://deepmind.google/models/model-cards/gemini-4-audio": {
+      "date": "2026-12-03",
+      "title": "Google「Gemini 4 Live」「Live Translate」",
+      "topic_key": "gemini-4-live-translate-release"
+    },
+    "https://arxiv.org/abs/2612.02084": {
+      "date": "2026-12-03",
+      "title": "上海AI Lab「Sage-Interaction」",
+      "topic_key": "sage-interaction-full-duplex-release"
+    },
+    "https://huggingface.co/internlm/Sage-Interaction": {
+      "date": "2026-12-03",
+      "title": "上海AI Lab「Sage-Interaction」",
+      "topic_key": "sage-interaction-full-duplex-release"
+    },
+    "https://github.com/InternLM/Sage-Interaction": {
+      "date": "2026-12-03",
+      "title": "上海AI Lab「Sage-Interaction」",
+      "topic_key": "sage-interaction-full-duplex-release"
+    },
+    "https://huggingface.co/blog/allenai/dr-tulu2": {
+      "date": "2026-12-03",
+      "title": "Ai2「DR Tulu 2」",
+      "topic_key": "ai2-dr-tulu-2-release"
+    },
+    "https://thedeepview.com/articles/new-google-open-model-speeds-cancer-research": {
+      "date": "2026-12-03",
+      "title": "Google DeepMind「CellGemma」",
+      "topic_key": "google-cellgemma-release"
+    },
+    "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time": {
+      "date": "2026-12-03",
+      "title": "AWS、Claudeをオンプレミス提供",
+      "topic_key": "aws-claude-on-premises-ai-factories"
     }
   }
 }
