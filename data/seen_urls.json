@@ -5560,6 +5560,31 @@
       "date": "2026-12-03",
       "title": "AWS、Claudeをオンプレミス提供",
       "topic_key": "aws-claude-on-premises-ai-factories"
+    },
+    "https://mistral.ai/news/glm-5-4": {
+      "date": "2026-12-04",
+      "title": "Z.ai GLM-5.4 on Mistral Cloud day zero",
+      "topic_key": "zai-glm-5.4-mistral-cloud-release"
+    },
+    "https://allenai.org/blog/molmoweb2": {
+      "date": "2026-12-04",
+      "title": "Ai2 MolmoWeb 2",
+      "topic_key": "ai2-molmoweb-2-release"
+    },
+    "https://mistral.ai/news/content-authenticity": {
+      "date": "2026-12-04",
+      "title": "Mistral output watermarking and C2PA",
+      "topic_key": "mistral-content-authenticity-watermark-c2pa"
+    },
+    "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker": {
+      "date": "2026-12-04",
+      "title": "Perplexity autonomous AI attacker postmortem",
+      "topic_key": "perplexity-autonomous-attacker-bedrock-credentials"
+    },
+    "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens": {
+      "date": "2026-12-04",
+      "title": "Perplexity autonomous AI attacker (TechCrunch)",
+      "topic_key": "perplexity-autonomous-attacker-bedrock-credentials"
     }
   }
 }
