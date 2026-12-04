@@ -5585,6 +5585,36 @@
       "date": "2026-12-04",
       "title": "Perplexity autonomous AI attacker (TechCrunch)",
       "topic_key": "perplexity-autonomous-attacker-bedrock-credentials"
+    },
+    "https://minimax.io/blog/m4": {
+      "date": "2026-12-05",
+      "title": "MiniMax M4",
+      "topic_key": "minimax-m4-api-launch-weights-pending"
+    },
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
+      "date": "2026-12-05",
+      "title": "Qwen4-35B-A3B",
+      "topic_key": "qwen4-35b-a3b-release"
+    },
+    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers": {
+      "date": "2026-12-05",
+      "title": "MedGemma 2",
+      "topic_key": "medgemma-2-release"
+    },
+    "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini": {
+      "date": "2026-12-05",
+      "title": "SOV-Omni-1-Mini",
+      "topic_key": "salesforce-sov-omni-1-mini-release"
+    },
+    "https://mistral.ai/news/mistral-crash-dynamics": {
+      "date": "2026-12-05",
+      "title": "Mistral Crashtral",
+      "topic_key": "mistral-crashtral-preview"
+    },
+    "https://arxiv.org/abs/2612.04257": {
+      "date": "2026-12-05",
+      "title": "Mistral Crashtral paper",
+      "topic_key": "mistral-crashtral-preview"
     }
   }
 }
