@@ -5615,6 +5615,26 @@
       "date": "2026-12-05",
       "title": "Mistral Crashtral paper",
       "topic_key": "mistral-crashtral-preview"
+    },
+    "https://allenai.org/blog/molmo3": {
+      "date": "2026-12-06",
+      "title": "Ai2「Molmo 3」",
+      "topic_key": "ai2-molmo-3-release"
+    },
+    "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746": {
+      "date": "2026-12-06",
+      "title": "Microsoft「MAI-Transcribe-2.5」",
+      "topic_key": "microsoft-mai-transcribe-2.5-preview"
+    },
+    "https://amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language": {
+      "date": "2026-12-06",
+      "title": "Amazon「Chronos-3」",
+      "topic_key": "amazon-chronos-3-release"
+    },
+    "https://infix.io/news/infix-v1-launch": {
+      "date": "2026-12-06",
+      "title": "InfiX「InfiX-V1」",
+      "topic_key": "infix-v1-release"
     }
   }
 }
