@@ -5635,6 +5635,46 @@
       "date": "2026-12-06",
       "title": "InfiX「InfiX-V1」",
       "topic_key": "infix-v1-release"
+    },
+    "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+      "date": "2026-12-07",
+      "title": "OpenAIとAnthropic、暗号の弱点を別々に発見したとする共同声明",
+      "topic_key": "openai-anthropic-joint-statement-cryptography-weaknesses"
+    },
+    "https://openai.com/index/joint-statement-post-quantum-cryptography": {
+      "date": "2026-12-07",
+      "title": "PQC移行を求める9社共同声明（経緯補助）",
+      "topic_key": "openai-anthropic-joint-statement-cryptography-weaknesses"
+    },
+    "https://github.com/anthropics/formal-math/tree/main/lattices": {
+      "date": "2026-12-07",
+      "title": "Anthropic格子暗号4論文（経緯補助）",
+      "topic_key": "openai-anthropic-joint-statement-cryptography-weaknesses"
+    },
+    "https://cirg.org/statements/1": {
+      "date": "2026-12-07",
+      "title": "CIRG初期評価（経緯補助）",
+      "topic_key": "openai-anthropic-joint-statement-cryptography-weaknesses"
+    },
+    "https://research.ibm.com/blog/anthropic-pqc-security": {
+      "date": "2026-12-07",
+      "title": "IBM Research評価（経緯補助）",
+      "topic_key": "openai-anthropic-joint-statement-cryptography-weaknesses"
+    },
+    "https://fish.audio/blog/fish-audio-s3-pro": {
+      "date": "2026-12-07",
+      "title": "Fish Audio S3 Pro",
+      "topic_key": "fish-audio-s3-pro-release"
+    },
+    "https://huggingface.co/blog/qvac/visionpsy2-blog": {
+      "date": "2026-12-07",
+      "title": "Tether VisionPsy2",
+      "topic_key": "tether-visionpsy2-release"
+    },
+    "https://huggingface.co/blog/multiversecomputingcai/ash-a-compact-robot-model": {
+      "date": "2026-12-07",
+      "title": "Multiverse Computing Ash",
+      "topic_key": "multiverse-ash-compact-vla-release"
     }
   }
 }
