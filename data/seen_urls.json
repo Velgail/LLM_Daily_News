@@ -5675,6 +5675,46 @@
       "date": "2026-12-07",
       "title": "Multiverse Computing Ash",
       "topic_key": "multiverse-ash-compact-vla-release"
+    },
+    "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026": {
+      "date": "2026-12-08",
+      "title": "OpenAI、4次元スムーズ・ポアンカレ予想の反証を主張（原稿6本とLean目標）",
+      "topic_key": "openai-exotic-four-spheres-poincare-claim"
+    },
+    "https://github.com/openai/math/pull/7": {
+      "date": "2026-12-08",
+      "title": "OpenAI、4次元スムーズ・ポアンカレ予想の反証を主張（原稿6本とLean目標）",
+      "topic_key": "openai-exotic-four-spheres-poincare-claim"
+    },
+    "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof": {
+      "date": "2026-12-08",
+      "title": "OpenAI、4次元スムーズ・ポアンカレ予想の反証を主張（原稿6本とLean目標）",
+      "topic_key": "openai-exotic-four-spheres-poincare-claim"
+    },
+    "https://github.com/openai/math/blob/main/lean/docs/381.md": {
+      "date": "2026-12-08",
+      "title": "OpenAI、4次元スムーズ・ポアンカレ予想の反証を主張（原稿6本とLean目標）",
+      "topic_key": "openai-exotic-four-spheres-poincare-claim"
+    },
+    "https://arcprize.org/blog/arc-prize-2026-results-analysis": {
+      "date": "2026-12-08",
+      "title": "ARC Prize 2026の結果",
+      "topic_key": "arc-prize-2026-results"
+    },
+    "https://techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model": {
+      "date": "2026-12-08",
+      "title": "OpenEuroLLM「Prelude 9B」",
+      "topic_key": "openeurollm-prelude-9b-release"
+    },
+    "https://github.com/facebookresearch/Mini-Frontier-Lab": {
+      "date": "2026-12-08",
+      "title": "Meta FAIR「Mini-Frontier-Lab」",
+      "topic_key": "meta-fair-mini-frontier-lab-benchmark"
+    },
+    "https://mini-frontier-lab.ai": {
+      "date": "2026-12-08",
+      "title": "Meta FAIR「Mini-Frontier-Lab」",
+      "topic_key": "meta-fair-mini-frontier-lab-benchmark"
     }
   }
 }
