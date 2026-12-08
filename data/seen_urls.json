@@ -5715,6 +5715,56 @@
       "date": "2026-12-08",
       "title": "Meta FAIR「Mini-Frontier-Lab」",
       "topic_key": "meta-fair-mini-frontier-lab-benchmark"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": {
+      "date": "2026-12-09",
+      "title": "Google「Nano Banana 3」——完成画像を最大6枚のレイヤーに分け、編集可能なSVGで返す画像モデル",
+      "topic_key": "google-nano-banana-3-release"
+    },
+    "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model": {
+      "date": "2026-12-09",
+      "title": "Google「Nano Banana 3」——完成画像を最大6枚のレイヤーに分け、編集可能なSVGで返す画像モデル",
+      "topic_key": "google-nano-banana-3-release"
+    },
+    "https://cohere.com/blog/transcribe-2": {
+      "date": "2026-12-09",
+      "title": "Cohere「Transcribe 2」と「Transcribe 2 Nano」——Apache 2.0の音声認識2種",
+      "topic_key": "cohere-transcribe-2-release"
+    },
+    "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version": {
+      "date": "2026-12-09",
+      "title": "Cohere「Transcribe 2」と「Transcribe 2 Nano」——Apache 2.0の音声認識2種",
+      "topic_key": "cohere-transcribe-2-release"
+    },
+    "https://arxiv.org/abs/2612.05429": {
+      "date": "2026-12-09",
+      "title": "Shengshu「Vidu S3」——1080pリアルタイム動画モデル、米国・EU・英国・韓国は対象外",
+      "topic_key": "shengshu-vidu-s3-release"
+    },
+    "https://huggingface.co/GensPI/Vidu-S3": {
+      "date": "2026-12-09",
+      "title": "Shengshu「Vidu S3」——1080pリアルタイム動画モデル、米国・EU・英国・韓国は対象外",
+      "topic_key": "shengshu-vidu-s3-release"
+    },
+    "https://github.com/shengshu-ai/Vidu-S3": {
+      "date": "2026-12-09",
+      "title": "Shengshu「Vidu S3」——1080pリアルタイム動画モデル、米国・EU・英国・韓国は対象外",
+      "topic_key": "shengshu-vidu-s3-release"
+    },
+    "https://github.com/shengshu-ai/Vidu-S3/blob/main/LICENSE": {
+      "date": "2026-12-09",
+      "title": "Shengshu「Vidu S3」——1080pリアルタイム動画モデル、米国・EU・英国・韓国は対象外",
+      "topic_key": "shengshu-vidu-s3-release"
+    },
+    "https://cryptobriefing.com/vidu-s3-video-models-usage-restrictions": {
+      "date": "2026-12-09",
+      "title": "Shengshu「Vidu S3」——1080pリアルタイム動画モデル、米国・EU・英国・韓国は対象外",
+      "topic_key": "shengshu-vidu-s3-release"
+    },
+    "https://interestingengineering.com/ai-robotics/spirit-ai-open-sources-spirit-v1-8": {
+      "date": "2026-12-09",
+      "title": "Spirit AI「Spirit v1.8」——ロボット基盤モデルの重みを公開",
+      "topic_key": "spirit-ai-spirit-v1.8-release"
     }
   }
 }
