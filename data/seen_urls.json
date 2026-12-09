@@ -5765,6 +5765,31 @@
       "date": "2026-12-09",
       "title": "Spirit AI「Spirit v1.8」——ロボット基盤モデルの重みを公開",
       "topic_key": "spirit-ai-spirit-v1.8-release"
+    },
+    "https://claude.com/changelog/cyber-safeguards-cryptanalysis": {
+      "date": "2026-12-10",
+      "title": "【続報】Anthropic、暗号解読の新手法開発をClaudeの利用規約で禁止",
+      "topic_key": "anthropic-claude-cryptanalysis-usage-policy-ban"
+    },
+    "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees": {
+      "date": "2026-12-10",
+      "title": "Google「Geminiエージェント for Workspace」段階展開、Claude/OpenAIモデルも選択可",
+      "topic_key": "google-gemini-agent-workspace-rollout-claude-openai-models"
+    },
+    "https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half": {
+      "date": "2026-12-10",
+      "title": "Meta「Muse Ember 1.1」",
+      "topic_key": "meta-muse-ember-1.1-release"
+    },
+    "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal": {
+      "date": "2026-12-10",
+      "title": "Alibaba系動画モデル「HappyWan」45秒生成",
+      "topic_key": "alibaba-happywan-video-model-launch"
+    },
+    "https://alibabacloud.com/help/en/model-studio/happywan-prime": {
+      "date": "2026-12-10",
+      "title": "HappyWan Prime Model Studio（補助）",
+      "topic_key": "alibaba-happywan-video-model-launch"
     }
   }
 }
