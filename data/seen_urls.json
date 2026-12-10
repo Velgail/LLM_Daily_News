@@ -5790,6 +5790,36 @@
       "date": "2026-12-10",
       "title": "HappyWan Prime Model Studio（補助）",
       "topic_key": "alibaba-happywan-video-model-launch"
+    },
+    "https://alignment.anthropic.com/2026/pretraining-misalignment": {
+      "date": "2026-12-11",
+      "title": "Anthropic、事前学習データの約3%を除くと「自発的な不整合」が減ったと報告",
+      "topic_key": "anthropic-pretraining-filtering-spontaneous-misalignment"
+    },
+    "https://huggingface.co/blog/allenai/google-cloud-neurips": {
+      "date": "2026-12-11",
+      "title": "Ai2が次期Olmoの途中経過を公開——72.6B・活性4.1BのMoE",
+      "topic_key": "ai2-next-olmo-technical-preview-tpu"
+    },
+    "https://unite.ai/ai2-previews-next-olmo-model-trained-on-google-cloud-tpus": {
+      "date": "2026-12-11",
+      "title": "Ai2が次期Olmoの途中経過を公開——72.6B・活性4.1BのMoE",
+      "topic_key": "ai2-next-olmo-technical-preview-tpu"
+    },
+    "https://axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit": {
+      "date": "2026-12-11",
+      "title": "NYT、SpaceXのAI部門を提訴——Grokのリアルタイム接地が争点",
+      "topic_key": "nyt-sues-spacexsi-grok-copyright-realtime-grounding"
+    },
+    "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training": {
+      "date": "2026-12-11",
+      "title": "NYT、SpaceXのAI部門を提訴——Grokのリアルタイム接地が争点",
+      "topic_key": "nyt-sues-spacexsi-grok-copyright-realtime-grounding"
+    },
+    "https://huggingface.co/blog/qvac/transcribepsy2": {
+      "date": "2026-12-11",
+      "title": "Tether QVAC TranscribePsy2——627Mと254Mの音声認識2種",
+      "topic_key": "tether-transcribepsy2-release"
     }
   }
 }
