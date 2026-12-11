@@ -5820,6 +5820,31 @@
       "date": "2026-12-11",
       "title": "Tether QVAC TranscribePsy2——627Mと254Mの音声認識2種",
       "topic_key": "tether-transcribepsy2-release"
+    },
+    "https://openai.com/index/introducing-gpt-6-3-astra": {
+      "date": "2026-12-12",
+      "title": "OpenAI「GPT-6.3 Astra」",
+      "topic_key": "openai-gpt-6.3-astra-release"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1": {
+      "date": "2026-12-12",
+      "title": "Google「Gemini Transcribe 1／Transcribe Live 1」",
+      "topic_key": "gemini-transcribe-1-release"
+    },
+    "https://zyphra.com/our-work/zaya1.5-8b-diffusion": {
+      "date": "2026-12-12",
+      "title": "Zyphra「ZAYA1.5-8B-Diffusion」",
+      "topic_key": "zyphra-zaya1.5-8b-diffusion-release"
+    },
+    "https://grafana.com/blog/introducing-gavel-1": {
+      "date": "2026-12-12",
+      "title": "Grafana「Gavel-1」",
+      "topic_key": "grafana-gavel-1-release"
+    },
+    "https://krummholz.ai/field-notes/atlantic-1-0": {
+      "date": "2026-12-12",
+      "title": "Krummholz AI「Atlantic 27B／Lite 4B 1.0」",
+      "topic_key": "krummholz-atlantic-1.0-release"
     }
   }
 }
