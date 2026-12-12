@@ -5845,6 +5845,21 @@
       "date": "2026-12-12",
       "title": "Krummholz AI「Atlantic 27B／Lite 4B 1.0」",
       "topic_key": "krummholz-atlantic-1.0-release"
+    },
+    "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges": {
+      "date": "2026-12-13",
+      "title": "英AISI「オープンウェイトのKimi K3.1 Proが、Claude Mythos 5と並ぶ攻撃力」",
+      "topic_key": "aisi-kimi-k3.1-pro-matches-mythos-5-cyber-ranges"
+    },
+    "https://bfl.ai/blog/flux-3-1-video": {
+      "date": "2026-12-13",
+      "title": "Black Forest Labs「FLUX 3.1 Video」",
+      "topic_key": "bfl-flux-3.1-video-release"
+    },
+    "https://unite.ai/tubitak-bilgem-releases-bilge-turkish-ai-models-for-local-deployment": {
+      "date": "2026-12-13",
+      "title": "TÜBİTAK BİLGEM「Bilge」トルコ語モデル3種を公開",
+      "topic_key": "tubitak-bilge-turkish-models-release"
     }
   }
 }
