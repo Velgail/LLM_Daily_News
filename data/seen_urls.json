@@ -5860,6 +5860,21 @@
       "date": "2026-12-13",
       "title": "TÜBİTAK BİLGEM「Bilge」トルコ語モデル3種を公開",
       "topic_key": "tubitak-bilge-turkish-models-release"
+    },
+    "https://claude.com/resources/articles/claude-duet-waitlist-lifted": {
+      "date": "2026-12-14",
+      "title": "Claude Duet、研究プレビューを終了し150か国超へ",
+      "topic_key": "claude-duet-ga-waitlist-lifted"
+    },
+    "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries": {
+      "date": "2026-12-14",
+      "title": "Claude Duet、研究プレビューを終了し150か国超へ",
+      "topic_key": "claude-duet-ga-waitlist-lifted"
+    },
+    "https://claude.com/blog/async-tools": {
+      "date": "2026-12-14",
+      "title": "Anthropic、非同期ツールをMessages APIで一般提供",
+      "topic_key": "anthropic-async-tools-messages-api-ga"
     }
   }
 }
