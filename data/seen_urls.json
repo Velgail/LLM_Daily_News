@@ -5875,6 +5875,21 @@
       "date": "2026-12-14",
       "title": "Anthropic、非同期ツールをMessages APIで一般提供",
       "topic_key": "anthropic-async-tools-messages-api-ga"
+    },
+    "https://fish.audio/blog/fish-audio-realtime1-mini": {
+      "date": "2026-12-15",
+      "title": "Fish Audio「Realtime1-Mini」——全二重の音声エージェントの中核を重み公開",
+      "topic_key": "fish-audio-realtime1-mini-release"
+    },
+    "https://aleph-alpha.com/en/blog/bienenelfe-mini": {
+      "date": "2026-12-15",
+      "title": "Aleph Alpha「Bienenelfe-Mini」——総11.9B・活性0.65Bの英独MoE",
+      "topic_key": "aleph-alpha-bienenelfe-mini-release"
+    },
+    "https://grafana.com/blog/introducing-grafana-o11y-1-flash": {
+      "date": "2026-12-15",
+      "title": "Grafana「O11y-1 Flash」——監視向けに微調整した27Bモデル",
+      "topic_key": "grafana-o11y-1-flash-release"
     }
   }
 }
