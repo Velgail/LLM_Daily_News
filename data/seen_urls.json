@@ -5890,6 +5890,31 @@
       "date": "2026-12-15",
       "title": "Grafana「O11y-1 Flash」——監視向けに微調整した27Bモデル",
       "topic_key": "grafana-o11y-1-flash-release"
+    },
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+      "date": "2026-12-16",
+      "title": "DeepSeek V4.1-Flash-1214",
+      "topic_key": "deepseek-v4.1-flash-1214-release"
+    },
+    "https://api-docs.deepseek.com/news/news261214": {
+      "date": "2026-12-16",
+      "title": "DeepSeek V4.1-Flash-1214",
+      "topic_key": "deepseek-v4.1-flash-1214-release"
+    },
+    "https://openai.com/index/meet-skydive": {
+      "date": "2026-12-16",
+      "title": "OpenAI Skydive",
+      "topic_key": "openai-skydive-chatgpt-mac-release"
+    },
+    "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant": {
+      "date": "2026-12-16",
+      "title": "Geminiエージェントと Gemini 4 Live 更新",
+      "topic_key": "gemini-agent-app-gemini-4-live-rollout"
+    },
+    "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode": {
+      "date": "2026-12-16",
+      "title": "Kling 4.5 Preview",
+      "topic_key": "kling-4.5-preview-release"
     }
   }
 }
