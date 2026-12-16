@@ -5915,6 +5915,26 @@
       "date": "2026-12-16",
       "title": "Kling 4.5 Preview",
       "topic_key": "kling-4.5-preview-release"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
+      "date": "2026-12-17",
+      "title": "Google「Gemini Decision 2」——判定モデル第2世代",
+      "topic_key": "gemini-decision-2-release"
+    },
+    "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents": {
+      "date": "2026-12-17",
+      "title": "NVIDIA「Nemotron 3.5 Decision」8B判定モデル",
+      "topic_key": "nemotron-3.5-decision-8b-release"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4": {
+      "date": "2026-12-17",
+      "title": "Google DeepMind「Lyria 4」音楽生成モデル",
+      "topic_key": "lyria-4-release"
+    },
+    "https://sakana.ai/sakana-code-release": {
+      "date": "2026-12-17",
+      "title": "【続報】Sakana AI「Fugu Max v2」",
+      "topic_key": "sakana-fugu-max-v2-release"
     }
   }
 }
