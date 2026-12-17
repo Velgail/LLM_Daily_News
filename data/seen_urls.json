@@ -5935,6 +5935,41 @@
       "date": "2026-12-17",
       "title": "【続報】Sakana AI「Fugu Max v2」",
       "topic_key": "sakana-fugu-max-v2-release"
+    },
+    "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia": {
+      "date": "2026-12-18",
+      "title": "Mistral「Mistral 5 Flash／Nano」プレビュー",
+      "topic_key": "mistral-5-flash-nano-open-weight-preview"
+    },
+    "https://x.com/mistralai/status/2133629913743663493": {
+      "date": "2026-12-18",
+      "title": "Mistral「Mistral 5 Flash／Nano」プレビュー",
+      "topic_key": "mistral-5-flash-nano-open-weight-preview"
+    },
+    "https://artificialanalysis.ai/models/mistral-5-0-flash": {
+      "date": "2026-12-18",
+      "title": "Mistral「Mistral 5 Flash／Nano」プレビュー",
+      "topic_key": "mistral-5-flash-nano-open-weight-preview"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1": {
+      "date": "2026-12-18",
+      "title": "Google「Gemini Live Duplex 1／Gemini Live 1」",
+      "topic_key": "gemini-live-duplex-1-release"
+    },
+    "https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers": {
+      "date": "2026-12-18",
+      "title": "Meta「Muse Realtime Voice」をAPI公開",
+      "topic_key": "meta-muse-realtime-voice-api-launch"
+    },
+    "https://thenewstack.io/meta-muse-realtime-voice": {
+      "date": "2026-12-18",
+      "title": "Meta「Muse Realtime Voice」をAPI公開",
+      "topic_key": "meta-muse-realtime-voice-api-launch"
+    },
+    "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features": {
+      "date": "2026-12-18",
+      "title": "Meta「Muse Image 2／Muse Video 2」",
+      "topic_key": "meta-muse-image-2-video-2-release"
     }
   }
 }
