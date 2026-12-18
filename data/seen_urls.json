@@ -5970,6 +5970,31 @@
       "date": "2026-12-18",
       "title": "Meta「Muse Image 2／Muse Video 2」",
       "topic_key": "meta-muse-image-2-video-2-release"
+    },
+    "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents": {
+      "date": "2026-12-19",
+      "title": "Google「Gemini Helium」",
+      "topic_key": "google-gemini-helium-release"
+    },
+    "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html": {
+      "date": "2026-12-19",
+      "title": "Google「Gemini Helium」",
+      "topic_key": "google-gemini-helium-release"
+    },
+    "https://openai.com/index/introducing-gpt-live-1-2": {
+      "date": "2026-12-19",
+      "title": "OpenAI「GPT-Live-1.2」",
+      "topic_key": "openai-gpt-live-1.2-video-release"
+    },
+    "https://thinkingmachines.ai/news/inkling-interaction": {
+      "date": "2026-12-19",
+      "title": "Thinking Machines「Inkling Interaction」プレビュー",
+      "topic_key": "thinking-machines-inkling-interaction-preview"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": {
+      "date": "2026-12-19",
+      "title": "Google「Gemini Titanium」",
+      "topic_key": "google-gemini-titanium-cyber-release"
     }
   }
 }
