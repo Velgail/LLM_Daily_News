@@ -5995,6 +5995,36 @@
       "date": "2026-12-19",
       "title": "Google「Gemini Titanium」",
       "topic_key": "google-gemini-titanium-cyber-release"
+    },
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
+      "date": "2026-12-20",
+      "title": "Anthropic、次のOpusから事前学習研究の依頼をブロック",
+      "topic_key": "anthropic-pretraining-research-blocks-next-opus"
+    },
+    "https://fortune.com/2026/06/11/anthropic-fable-5-silent-downgrade-backlash-national-security-transparency": {
+      "date": "2026-12-20",
+      "title": "Fable 5の沈黙の性能低下への批判（経緯ブロック補助リファレンス）",
+      "topic_key": "anthropic-pretraining-research-blocks-next-opus"
+    },
+    "https://www.kunc.org/npr-news/2026-12-16/states-sue-openai-meta-anthropic-and-chinese-ai-giants-over-catastrophic-risks": {
+      "date": "2026-12-20",
+      "title": "4州の司法長官がAI主要9社を提訴",
+      "topic_key": "four-states-sue-nine-ai-developers-high-risk-ai"
+    },
+    "https://research.meta.ai/blog/muse-glimmer-1-5": {
+      "date": "2026-12-20",
+      "title": "Meta「Muse Glimmer 1.5」30B密モデル、Apache 2.0",
+      "topic_key": "meta-muse-glimmer-1.5-release"
+    },
+    "https://www.primeintellect.ai/blog/intellect-4": {
+      "date": "2026-12-20",
+      "title": "Prime Intellect「INTELLECT-4」284B MoE、MIT",
+      "topic_key": "prime-intellect-intellect-4-release"
+    },
+    "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3": {
+      "date": "2026-12-20",
+      "title": "NVIDIA「Nemotron-Labs Cascade-3」30B-A3B",
+      "topic_key": "nvidia-nemotron-labs-cascade-3-release"
     }
   }
 }
