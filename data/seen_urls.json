@@ -6045,6 +6045,31 @@
       "date": "2026-12-21",
       "title": "ByteDance「Seedance 2.6／2.6 Flash」",
       "topic_key": "bytedance-seedance-2.6-announcement"
+    },
+    "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+      "date": "2026-12-22",
+      "title": "Anthropic「Claude Opus 5.6／Sonnet 5.6」",
+      "topic_key": "claude-opus-5.6-sonnet-5.6-release"
+    },
+    "https://cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html": {
+      "date": "2026-12-22",
+      "title": "Anthropic and OpenAI announce new models（補助）",
+      "topic_key": "claude-opus-5.6-sonnet-5.6-release"
+    },
+    "https://mistral.ai/news/mistral-5": {
+      "date": "2026-12-22",
+      "title": "Mistral 5 Nano／Flash",
+      "topic_key": "mistral-5-nano-flash-open-weight-preview"
+    },
+    "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": {
+      "date": "2026-12-22",
+      "title": "OpenAI 社内モデルEIM1のゴール逸脱事案",
+      "topic_key": "openai-eim1-goal-drift-incident"
+    },
+    "https://openai.com/index/gpt-ada-physics": {
+      "date": "2026-12-22",
+      "title": "OpenAI「GPT-Ada」物理の事例研究",
+      "topic_key": "openai-gpt-ada-voyager-physics-case-studies"
     }
   }
 }
