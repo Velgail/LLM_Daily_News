@@ -6070,6 +6070,56 @@
       "date": "2026-12-22",
       "title": "OpenAI「GPT-Ada」物理の事例研究",
       "topic_key": "openai-gpt-ada-voyager-physics-case-studies"
+    },
+    "https://anthropic.com/news/piloting-a-speed-limit": {
+      "date": "2026-12-23",
+      "title": "【続報】Anthropic、速度制限の試験結果を公表",
+      "topic_key": "anthropic-rsi-speed-limit-pilot-model8-results"
+    },
+    "https://axios.com/2026/12/22/anthropic-ai-pause-safety-research": {
+      "date": "2026-12-23",
+      "title": "【続報】Anthropic、速度制限の試験結果を公表（補助）",
+      "topic_key": "anthropic-rsi-speed-limit-pilot-model8-results"
+    },
+    "https://thenextweb.com/news/anthropic-ai-speed-limit-model-8-pilot-axios-hollow": {
+      "date": "2026-12-23",
+      "title": "【続報】Anthropic、速度制限の試験結果を公表（補助）",
+      "topic_key": "anthropic-rsi-speed-limit-pilot-model8-results"
+    },
+    "https://anthropic.com/news/updating-claudes-constitution": {
+      "date": "2026-12-23",
+      "title": "Anthropic、Claudeの憲法を改訂",
+      "topic_key": "anthropic-claude-constitution-v2"
+    },
+    "https://openai.com/index/introducing-gpt-6-2-cyber": {
+      "date": "2026-12-23",
+      "title": "OpenAI「GPT-6.2 Cyber」",
+      "topic_key": "openai-gpt-6.2-cyber-release"
+    },
+    "https://kimi.ai/blog/kimi-k3-2-flash": {
+      "date": "2026-12-23",
+      "title": "Moonshot「Kimi K3.2 Flash」",
+      "topic_key": "moonshot-kimi-k3.2-flash-release"
+    },
+    "https://cellcog.ai/blog/kimi-k3-2-flash": {
+      "date": "2026-12-23",
+      "title": "Moonshot「Kimi K3.2 Flash」（補助）",
+      "topic_key": "moonshot-kimi-k3.2-flash-release"
+    },
+    "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family": {
+      "date": "2026-12-23",
+      "title": "Mistral「Voxtral 3.1」",
+      "topic_key": "mistral-voxtral-3.1-release"
+    },
+    "https://hol.org/blog/mistral-voxtral-3-1": {
+      "date": "2026-12-23",
+      "title": "Mistral「Voxtral 3.1」（補助）",
+      "topic_key": "mistral-voxtral-3.1-release"
+    },
+    "https://mistral.ai/news/mistral-discovery": {
+      "date": "2026-12-23",
+      "title": "Mistral Discovery",
+      "topic_key": "mistral-discovery-science-team-launch"
     }
   }
 }
