@@ -6175,6 +6175,71 @@
       "date": "2026-12-24",
       "title": "ChatGPT 金融機関向け拡充",
       "topic_key": "openai-chatgpt-financial-services-update"
+    },
+    "https://iacr.org/policy/ai_statement.html": {
+      "date": "2026-12-25",
+      "title": "IACR理事会、AIと暗号研究の自由に関する声明",
+      "topic_key": "iacr-statement-ai-cryptography-restrictions"
+    },
+    "https://anthropic.com/news/joint-statement-cryptography": {
+      "date": "2026-12-25",
+      "title": "暗号の弱点に関する共同声明（経緯ブロック補助リファレンス）",
+      "topic_key": "iacr-statement-ai-cryptography-restrictions"
+    },
+    "https://cryptography-letter.ai": {
+      "date": "2026-12-25",
+      "title": "暗号研究者の公開書簡（経緯ブロック補助リファレンス）",
+      "topic_key": "iacr-statement-ai-cryptography-restrictions"
+    },
+    "https://github.com/anthropics/crypto-notes": {
+      "date": "2026-12-25",
+      "title": "Anthropic、暗号研究ノート集をGitHubに公開",
+      "topic_key": "anthropic-crypto-notes-github-release"
+    },
+    "https://officechai.com/ai/anthropic-quietly-dumps-222-cryptography-research-notes-on-github-including-claimed-proofs-of-decades-old-open-problems": {
+      "date": "2026-12-25",
+      "title": "Anthropic暗号研究ノート222件の報道",
+      "topic_key": "anthropic-crypto-notes-github-release"
+    },
+    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government": {
+      "date": "2026-12-25",
+      "title": "アルトマン氏、AI監督の連邦機関新設を提案",
+      "topic_key": "altman-proposes-federal-ai-agency"
+    },
+    "https://x.com/sama/status/2135841878721589325": {
+      "date": "2026-12-25",
+      "title": "アルトマン氏のX投稿",
+      "topic_key": "altman-proposes-federal-ai-agency"
+    },
+    "https://pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans": {
+      "date": "2026-12-25",
+      "title": "ホワイトハウス作業部会のAI法執行覚書",
+      "topic_key": "white-house-si-force-existing-law-memo"
+    },
+    "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks": {
+      "date": "2026-12-25",
+      "title": "Cloudflare、AIによる攻撃への防御の教訓",
+      "topic_key": "cloudflare-ai-powered-attacks-ir-surge-report"
+    },
+    "https://huggingface.co/sensenova/SenseNova-Decision-4B": {
+      "date": "2026-12-25",
+      "title": "SenseNova-Decision-4Bモデルカード",
+      "topic_key": "sensenova-decision-4b-release"
+    },
+    "https://technode.com/2026/12/24/sensetime-open-sources-4b-ai-model-for-real-time-decision-making": {
+      "date": "2026-12-25",
+      "title": "SenseTime、判定モデルを公開",
+      "topic_key": "sensenova-decision-4b-release"
+    },
+    "https://technode.com/2026/12/23/tencent-launches-hy-world-3-to-turn-images-into-editable-3d-worlds": {
+      "date": "2026-12-25",
+      "title": "Tencent Hy World 3発表",
+      "topic_key": "tencent-hy-world-3-release"
+    },
+    "https://dev.to/paullovelace/tencent-hy-world-3-text-to-editable-3d-worlds-8k-panoramas-no-weights-yet-4cej": {
+      "date": "2026-12-25",
+      "title": "Hy World 3の公開範囲の整理",
+      "topic_key": "tencent-hy-world-3-release"
     }
   }
 }
