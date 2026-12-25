@@ -6240,6 +6240,51 @@
       "date": "2026-12-25",
       "title": "Hy World 3の公開範囲の整理",
       "topic_key": "tencent-hy-world-3-release"
+    },
+    "https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version": {
+      "date": "2026-12-26",
+      "title": "xAI「Grok 4.8」をループ型に差し替え",
+      "topic_key": "xai-grok-4.8-looped-model-swap"
+    },
+    "https://x.com/elonmusk/status/2133743338071212488": {
+      "date": "2026-12-26",
+      "title": "Grok 4.8の当初予定（経緯）",
+      "topic_key": "xai-grok-4.8-looped-model-swap"
+    },
+    "https://x.com/elonmusk/status/2136222634945790377": {
+      "date": "2026-12-26",
+      "title": "Grok 4.8差し替えの投稿（経緯）",
+      "topic_key": "xai-grok-4.8-looped-model-swap"
+    },
+    "https://huggingface.co/tencent/Hy4.1-flash": {
+      "date": "2026-12-26",
+      "title": "Tencent「Hy4.1 flash」",
+      "topic_key": "tencent-hy4.1-flash-release"
+    },
+    "https://huggingface.co/tencent/Hy4.1-flash/raw/main/LICENSE": {
+      "date": "2026-12-26",
+      "title": "Tencent Hy4.1 flash ライセンス",
+      "topic_key": "tencent-hy4.1-flash-release"
+    },
+    "https://zyphra.com/our-work/zonos3-small": {
+      "date": "2026-12-26",
+      "title": "Zyphra「ZONOS3-Small」",
+      "topic_key": "zyphra-zonos3-small-release"
+    },
+    "https://huggingface.co/Zyphra/ZONOS3-Small": {
+      "date": "2026-12-26",
+      "title": "ZONOS3-Small モデルカード",
+      "topic_key": "zyphra-zonos3-small-release"
+    },
+    "https://huggingface.co/neuphonic/neutts-mini-1": {
+      "date": "2026-12-26",
+      "title": "Neuphonic「NeuTTS Mini 1」",
+      "topic_key": "neuphonic-neutts-mini-1-release"
+    },
+    "https://github.com/neuphonic/neutts/releases": {
+      "date": "2026-12-26",
+      "title": "NeuTTS 2.0.0 リリースノート",
+      "topic_key": "neuphonic-neutts-mini-1-release"
     }
   }
 }
