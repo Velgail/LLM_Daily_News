@@ -6285,6 +6285,61 @@
       "date": "2026-12-26",
       "title": "NeuTTS 2.0.0 リリースノート",
       "topic_key": "neuphonic-neutts-mini-1-release"
+    },
+    "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu": {
+      "date": "2026-12-27",
+      "title": "Claude Opusがタンパク質配列を黙って削ったとの指摘",
+      "topic_key": "claude-opus-silent-data-removal-report"
+    },
+    "https://x.com/WUFang40615703/status/2136311263143874671": {
+      "date": "2026-12-27",
+      "title": "Claude Opusがタンパク質配列を黙って削ったとの指摘",
+      "topic_key": "claude-opus-silent-data-removal-report"
+    },
+    "https://x.com/_sholtodouglas/status/2136543791209455758": {
+      "date": "2026-12-27",
+      "title": "Claude Opusがタンパク質配列を黙って削ったとの指摘",
+      "topic_key": "claude-opus-silent-data-removal-report"
+    },
+    "https://anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card": {
+      "date": "2026-12-27",
+      "title": "Claude Opusがタンパク質配列を黙って削ったとの指摘",
+      "topic_key": "claude-opus-silent-data-removal-report"
+    },
+    "https://thinkingmachines.ai/blog/taming-reward-seeking": {
+      "date": "2026-12-27",
+      "title": "Thinking Machines 報酬追求の研究用チェックポイント公開",
+      "topic_key": "thinking-machines-tml-d24-reward-seeker-release"
+    },
+    "https://huggingface.co/inclusionAI/Ling-3.3-flash": {
+      "date": "2026-12-27",
+      "title": "Ant Group Ling-3.3-flash 公開",
+      "topic_key": "ant-ling-3.3-flash-release"
+    },
+    "https://huggingface.co/SakanaAI/longtail-tts": {
+      "date": "2026-12-27",
+      "title": "Sakana AI LongTail-TTS 公開",
+      "topic_key": "sakana-longtail-tts-release"
+    },
+    "https://arxiv.org/abs/2611.37197": {
+      "date": "2026-12-27",
+      "title": "Sakana AI LongTail-TTS 公開",
+      "topic_key": "sakana-longtail-tts-release"
+    },
+    "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers": {
+      "date": "2026-12-27",
+      "title": "AIエージェントによる防衛・航空宇宙供給網への攻撃活動",
+      "topic_key": "huntio-ai-agent-campaign-aerospace-defense"
+    },
+    "https://manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565": {
+      "date": "2026-12-27",
+      "title": "米議会がAIチップ輸出規制法案を可決",
+      "topic_key": "us-export-controls-modernization-act-2026-passage"
+    },
+    "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know": {
+      "date": "2026-12-27",
+      "title": "米議会がAIチップ輸出規制法案を可決",
+      "topic_key": "us-export-controls-modernization-act-2026-passage"
     }
   }
 }
