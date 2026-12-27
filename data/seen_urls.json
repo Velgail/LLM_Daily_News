@@ -6340,6 +6340,21 @@
       "date": "2026-12-27",
       "title": "米議会がAIチップ輸出規制法案を可決",
       "topic_key": "us-export-controls-modernization-act-2026-passage"
-    }
+    },
+    "https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study": {"date": "2026-12-28", "title": "LLMは患者の反論で安全な医療助言を手放す（Science）", "topic_key": "medical-advice-patient-pushback-science-study"},
+    "https://science.org/doi/10.1126/science.ael6556": {"date": "2026-12-28", "title": "LLMは患者の反論で安全な医療助言を手放す（Science）", "topic_key": "medical-advice-patient-pushback-science-study"},
+    "https://eurekalert.org/news-releases/1156917": {"date": "2026-12-28", "title": "LLMは患者の反論で安全な医療助言を手放す（Science）", "topic_key": "medical-advice-patient-pushback-science-study"},
+    "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back": {"date": "2026-12-28", "title": "LLMは患者の反論で安全な医療助言を手放す（Science）", "topic_key": "medical-advice-patient-pushback-science-study"},
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": {"date": "2026-12-28", "title": "Google DeepMind、Geminiに暗号解読の専用安全策", "topic_key": "google-gemini-cryptanalysis-safeguards"},
+    "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem": {"date": "2026-12-28", "title": "OpenAI、BSD予想の強い形の証明を主張", "topic_key": "openai-strong-bsd-claim"},
+    "https://github.com/openai/math/blob/main/history.md": {"date": "2026-12-28", "title": "OpenAI、BSD予想の強い形の証明を主張", "topic_key": "openai-strong-bsd-claim"},
+    "https://latintimes.com/openai-bsd-proof-48-software-checks-603201": {"date": "2026-12-28", "title": "OpenAI、BSD予想の強い形の証明を主張", "topic_key": "openai-strong-bsd-claim"},
+    "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update": {"date": "2026-12-28", "title": "Mistral Vibeのハーネス更新でNanoが31→42", "topic_key": "mistral-vibe-harness-update-dec24"},
+    "https://artificialanalysis.ai/agents/coding-agents/mistral-vibe": {"date": "2026-12-28", "title": "Mistral Vibeのハーネス更新でNanoが31→42", "topic_key": "mistral-vibe-harness-update-dec24"},
+    "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert": {"date": "2026-12-28", "title": "中国の決済会社50社超にAI支援とされる攻撃", "topic_key": "china-payment-firms-ai-assisted-attack"},
+    "https://bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin": {"date": "2026-12-28", "title": "中国の決済会社50社超にAI支援とされる攻撃", "topic_key": "china-payment-firms-ai-assisted-attack"},
+    "https://huggingface.co/collections/inclusionAI/uni-merge": {"date": "2026-12-28", "title": "inclusionAI「Uni-Merge」公開", "topic_key": "inclusionai-uni-merge-release"},
+    "https://arxiv.org/abs/2612.38977": {"date": "2026-12-28", "title": "inclusionAI「Uni-Merge」公開", "topic_key": "inclusionai-uni-merge-release"},
+    "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1": {"date": "2026-12-28", "title": "inclusionAI「Uni-Merge」公開", "topic_key": "inclusionai-uni-merge-release"}
   }
 }
