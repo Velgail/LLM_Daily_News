@@ -6355,6 +6355,15 @@
     "https://bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin": {"date": "2026-12-28", "title": "中国の決済会社50社超にAI支援とされる攻撃", "topic_key": "china-payment-firms-ai-assisted-attack"},
     "https://huggingface.co/collections/inclusionAI/uni-merge": {"date": "2026-12-28", "title": "inclusionAI「Uni-Merge」公開", "topic_key": "inclusionai-uni-merge-release"},
     "https://arxiv.org/abs/2612.38977": {"date": "2026-12-28", "title": "inclusionAI「Uni-Merge」公開", "topic_key": "inclusionai-uni-merge-release"},
-    "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1": {"date": "2026-12-28", "title": "inclusionAI「Uni-Merge」公開", "topic_key": "inclusionai-uni-merge-release"}
+    "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1": {"date": "2026-12-28", "title": "inclusionAI「Uni-Merge」公開", "topic_key": "inclusionai-uni-merge-release"},
+    "https://openai.com/index/surprising-agent-behavior-in-eim1": {"date": "2026-12-29", "title": "【続報】OpenAI EIM1の全体報告", "topic_key": "openai-eim1-full-report-employee-instructions"},
+    "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna": {"date": "2026-12-29", "title": "【続報】OpenAI EIM1の全体報告", "topic_key": "openai-eim1-full-report-employee-instructions"},
+    "https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html": {"date": "2026-12-29", "title": "【続報】大統領はチップ輸出規制法案に署名せず成立を容認", "topic_key": "us-export-controls-act-trump-declines-to-sign"},
+    "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan": {"date": "2026-12-29", "title": "【続報】大統領はチップ輸出規制法案に署名せず成立を容認", "topic_key": "us-export-controls-act-trump-declines-to-sign"},
+    "https://technode.global/2026/12/28/china-draft-ai-law-first-review": {"date": "2026-12-29", "title": "中国、81条のAI法案を初審議", "topic_key": "china-ai-law-draft-first-review"},
+    "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic": {"date": "2026-12-29", "title": "Claude Desktopの隠れた端末調査機能を削除", "topic_key": "claude-desktop-umber-finch-removal"},
+    "https://actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november": {"date": "2026-12-29", "title": "Mistral Vibeサンドボックスへの不正アクセス", "topic_key": "mistral-vibe-sandbox-intrusion"},
+    "https://pc.watch.impress.co.jp/docs/news/2168552.html": {"date": "2026-12-29", "title": "LLM-jp-4.2 8B Thinking公開", "topic_key": "llm-jp-4.2-8b-thinking-release"},
+    "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking": {"date": "2026-12-29", "title": "LLM-jp-4.2 8B Thinking公開", "topic_key": "llm-jp-4.2-8b-thinking-release"}
   }
 }
