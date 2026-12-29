@@ -6364,6 +6364,76 @@
     "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic": {"date": "2026-12-29", "title": "Claude Desktopの隠れた端末調査機能を削除", "topic_key": "claude-desktop-umber-finch-removal"},
     "https://actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november": {"date": "2026-12-29", "title": "Mistral Vibeサンドボックスへの不正アクセス", "topic_key": "mistral-vibe-sandbox-intrusion"},
     "https://pc.watch.impress.co.jp/docs/news/2168552.html": {"date": "2026-12-29", "title": "LLM-jp-4.2 8B Thinking公開", "topic_key": "llm-jp-4.2-8b-thinking-release"},
-    "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking": {"date": "2026-12-29", "title": "LLM-jp-4.2 8B Thinking公開", "topic_key": "llm-jp-4.2-8b-thinking-release"}
+    "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking": {"date": "2026-12-29", "title": "LLM-jp-4.2 8B Thinking公開", "topic_key": "llm-jp-4.2-8b-thinking-release"},
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment": {
+      "date": "2026-12-30",
+      "title": "Google「Gemini 4のコード流出」公表",
+      "topic_key": "google-gemini-4-code-theft-testing-environment"
+    },
+    "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach": {
+      "date": "2026-12-30",
+      "title": "Google「Gemini 4のコード流出」公表",
+      "topic_key": "google-gemini-4-code-theft-testing-environment"
+    },
+    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": {
+      "date": "2026-12-30",
+      "title": "Anthropic、Claude端末調査の収集項目と削除方針を公表",
+      "topic_key": "claude-desktop-umber-finch-apology-data-deletion"
+    },
+    "https://objective-see.org/blog/blog_0x8B.html": {
+      "date": "2026-12-30",
+      "title": "Anthropic、Claude端末調査の収集項目と削除方針を公表",
+      "topic_key": "claude-desktop-umber-finch-apology-data-deletion"
+    },
+    "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations": {
+      "date": "2026-12-30",
+      "title": "研究者7人の宣誓供述（4州の訴訟）",
+      "topic_key": "four-states-ai-suit-researcher-declarations"
+    },
+    "https://thedailyrecord.com/2026/12/28/ex-openai-anthropic-researchers-allege-weakened-ai-safety-standards": {
+      "date": "2026-12-30",
+      "title": "研究者7人の宣誓供述（4州の訴訟）",
+      "topic_key": "four-states-ai-suit-researcher-declarations"
+    },
+    "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos": {
+      "date": "2026-12-30",
+      "title": "AI5社CEO、2月9日に米下院で証言へ",
+      "topic_key": "house-energy-commerce-ai-ceo-hearing-2027-02"
+    },
+    "https://engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety": {
+      "date": "2026-12-30",
+      "title": "AI5社CEO、2月9日に米下院で証言へ",
+      "topic_key": "house-energy-commerce-ai-ceo-hearing-2027-02"
+    },
+    "https://digital.go.jp/procurement/2f3eeaf7-51cf-4f80-923d-94a87536385e": {
+      "date": "2026-12-30",
+      "title": "デジタル庁、源内の国産基盤モデル使用権を公募",
+      "topic_key": "japan-digital-agency-gennai-foundation-model-procurement-fy2027"
+    },
+    "https://digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2f3eeaf7-51cf-4f80-923d-94a87536385e/0397e613/20261228_procurement_public_notice_outline_genai_02.pdf": {
+      "date": "2026-12-30",
+      "title": "デジタル庁、源内の国産基盤モデル使用権を公募",
+      "topic_key": "japan-digital-agency-gennai-foundation-model-procurement-fy2027"
+    },
+    "https://digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2f3eeaf7-51cf-4f80-923d-94a87536385e/1c8ba5f0/20261228_procurement_public_notice_outline_genai_01.pdf": {
+      "date": "2026-12-30",
+      "title": "デジタル庁、源内の国産基盤モデル使用権を公募",
+      "topic_key": "japan-digital-agency-gennai-foundation-model-procurement-fy2027"
+    },
+    "https://huggingface.co/Dexmal/DM1-Flash": {
+      "date": "2026-12-30",
+      "title": "Dexmal「DM1-Flash」公開",
+      "topic_key": "dexmal-dm1-flash-robot-model-release"
+    },
+    "https://github.com/Dexmal/OpenDM": {
+      "date": "2026-12-30",
+      "title": "Dexmal「DM1-Flash」公開",
+      "topic_key": "dexmal-dm1-flash-robot-model-release"
+    },
+    "https://ai.info/news/dexmal-dm1-flash-robot-model-release": {
+      "date": "2026-12-30",
+      "title": "Dexmal「DM1-Flash」公開",
+      "topic_key": "dexmal-dm1-flash-robot-model-release"
+    }
   }
 }
