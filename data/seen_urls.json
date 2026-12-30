@@ -6434,6 +6434,66 @@
       "date": "2026-12-30",
       "title": "Dexmal「DM1-Flash」公開",
       "topic_key": "dexmal-dm1-flash-robot-model-release"
+    },
+    "https://huggingface.co/openbmb/MiniCPM-o-5_5": {
+      "date": "2026-12-31",
+      "title": "OpenBMB「MiniCPM-o 5.5」公開",
+      "topic_key": "openbmb-minicpm-o-5.5-release"
+    },
+    "https://github.com/OpenBMB/MiniCPM-o": {
+      "date": "2026-12-31",
+      "title": "OpenBMB「MiniCPM-o 5.5」公開",
+      "topic_key": "openbmb-minicpm-o-5.5-release"
+    },
+    "https://huggingface.co/inclusionAI/LLaDA3.0-Live": {
+      "date": "2026-12-31",
+      "title": "inclusionAI「LLaDA3.0-Live」公開",
+      "topic_key": "inclusionai-llada3.0-live-release"
+    },
+    "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits": {
+      "date": "2026-12-31",
+      "title": "Alibaba「Qwen-Image-3.5」提供開始",
+      "topic_key": "qwen-image-3.5-release"
+    },
+    "https://huggingface.co/facebook/stem-fission": {
+      "date": "2026-12-31",
+      "title": "Meta「Stem Fission」公開",
+      "topic_key": "meta-stem-fission-release"
+    },
+    "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect": {
+      "date": "2026-12-31",
+      "title": "Moore Threads「MTT S6000」発表",
+      "topic_key": "moore-threads-mtt-s6000-c256-announcement"
+    },
+    "https://scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system": {
+      "date": "2026-12-31",
+      "title": "Moore Threads「MTT S6000」発表",
+      "topic_key": "moore-threads-mtt-s6000-c256-announcement"
+    },
+    "https://x.com/mustafasuleyman/status/2137942334503370810": {
+      "date": "2026-12-31",
+      "title": "Suleyman氏の2027年予測とトークン課税案",
+      "topic_key": "suleyman-2027-predictions-token-tax"
+    },
+    "https://gulfnews.com/business/will-ai-get-smarter-than-you-by-2027-microsoft-ai-boss-makes-15-bold-predictions-1.500800749": {
+      "date": "2026-12-31",
+      "title": "Suleyman氏の2027年予測とトークン課税案",
+      "topic_key": "suleyman-2027-predictions-token-tax"
+    },
+    "https://news.sulat.com/2026/12/30/suleyman-ai-predictions": {
+      "date": "2026-12-31",
+      "title": "Suleyman氏の2027年予測とトークン課税案",
+      "topic_key": "suleyman-2027-predictions-token-tax"
+    },
+    "https://dfs.ny.gov/digit/Frontier-Developers": {
+      "date": "2026-12-31",
+      "title": "ニューヨーク州RAISE Act施行",
+      "topic_key": "new-york-raise-act-effective-2027-01"
+    },
+    "https://nysenate.gov/legislation/laws/GBS/1427": {
+      "date": "2026-12-31",
+      "title": "ニューヨーク州RAISE Act施行",
+      "topic_key": "new-york-raise-act-effective-2027-01"
     }
   }
 }
