@@ -6494,6 +6494,24 @@
       "date": "2026-12-31",
       "title": "ニューヨーク州RAISE Act施行",
       "topic_key": "new-york-raise-act-effective-2027-01"
-    }
+    },
+    "https://casrai.org/news/chatgpt-app-sent-code-changes-openai-analytics-off-bug-since-june-2026": {"date": "2027-01-01", "title": "Codexアプリが解析オフでも未コミットのコードを送信", "topic_key": "openai-codex-desktop-diff-upload-analytics-off"},
+    "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass": {"date": "2027-01-01", "title": "Codexアプリが解析オフでも未コミットのコードを送信", "topic_key": "openai-codex-desktop-diff-upload-analytics-off"},
+    "https://github.com/openai/codex/issues/71902": {"date": "2027-01-01", "title": "Codexアプリが解析オフでも未コミットのコードを送信", "topic_key": "openai-codex-desktop-diff-upload-analytics-off"},
+    "https://dev.to/nehumorist/auditing-openai-codex-desktop-516-token-cutoffs-live-1-mib-git-diffs-and-unzeroed-sqlite-c48": {"date": "2027-01-01", "title": "Codexアプリが解析オフでも未コミットのコードを送信", "topic_key": "openai-codex-desktop-diff-upload-analytics-off"},
+    "https://x.com/thsottiaux/status/2138705110570336332": {"date": "2027-01-01", "title": "Codexアプリが解析オフでも未コミットのコードを送信", "topic_key": "openai-codex-desktop-diff-upload-analytics-off"},
+    "https://csrc.nist.gov/projects/crypto-transitions": {"date": "2027-01-01", "title": "NISTがP-256とEd25519の期限を2027年末へ前倒し", "topic_key": "us-usg-ai-cryptanalysis-followup-nist-p256-ed25519-2027"},
+    "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries": {"date": "2027-01-01", "title": "NISTがP-256とEd25519の期限を2027年末へ前倒し", "topic_key": "us-usg-ai-cryptanalysis-followup-nist-p256-ed25519-2027"},
+    "https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography": {"date": "2027-01-01", "title": "NISTがP-256とEd25519の期限を2027年末へ前倒し", "topic_key": "us-usg-ai-cryptanalysis-followup-nist-p256-ed25519-2027"},
+    "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF": {"date": "2027-01-01", "title": "NISTがP-256とEd25519の期限を2027年末へ前倒し", "topic_key": "us-usg-ai-cryptanalysis-followup-nist-p256-ed25519-2027"},
+    "https://words.filippo.io/nsa-advisory": {"date": "2027-01-01", "title": "NISTがP-256とEd25519の期限を2027年末へ前倒し", "topic_key": "us-usg-ai-cryptanalysis-followup-nist-p256-ed25519-2027"},
+    "https://postquantum.com/security-pqc/nist-deprecates-p256-ed25519": {"date": "2027-01-01", "title": "NISTがP-256とEd25519の期限を2027年末へ前倒し", "topic_key": "us-usg-ai-cryptanalysis-followup-nist-p256-ed25519-2027"},
+    "https://spacexsi.com/news/grok-5": {"date": "2027-01-01", "title": "Grok 5のベータを公開", "topic_key": "xai-grok-5-beta-launch"},
+    "https://socialnews.xyz/2026/12/31/musk-names-next-xai-model-grok-5-and-opens-beta-to-select-users": {"date": "2027-01-01", "title": "Grok 5のベータを公開", "topic_key": "xai-grok-5-beta-launch"},
+    "https://river.ai/river-1-base": {"date": "2027-01-01", "title": "River AIがRiver-1-Baseを公開", "topic_key": "river-ai-river-1-base-release"},
+    "https://huggingface.co/riverai-org/River-1-Base": {"date": "2027-01-01", "title": "River AIがRiver-1-Baseを公開", "topic_key": "river-ai-river-1-base-release"},
+    "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm": {"date": "2027-01-01", "title": "ワシントン州とオレゴン州のAIコンパニオン法が施行", "topic_key": "washington-oregon-ai-companion-laws-effective-2027-01"},
+    "https://oregonlegislature.gov/bills_laws/lawsstatutes/2026orLaw0085.pdf": {"date": "2027-01-01", "title": "ワシントン州とオレゴン州のAIコンパニオン法が施行", "topic_key": "washington-oregon-ai-companion-laws-effective-2027-01"},
+    "https://pandaily.com/xiaomi-robotics-2-embodied-model-20-hour-factory-run": {"date": "2027-01-01", "title": "Xiaomi-Robotics-2を発表", "topic_key": "xiaomi-robotics-2-release"}
   }
 }
