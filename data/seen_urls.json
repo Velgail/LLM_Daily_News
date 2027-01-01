@@ -6512,6 +6512,76 @@
     "https://huggingface.co/riverai-org/River-1-Base": {"date": "2027-01-01", "title": "River AIがRiver-1-Baseを公開", "topic_key": "river-ai-river-1-base-release"},
     "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm": {"date": "2027-01-01", "title": "ワシントン州とオレゴン州のAIコンパニオン法が施行", "topic_key": "washington-oregon-ai-companion-laws-effective-2027-01"},
     "https://oregonlegislature.gov/bills_laws/lawsstatutes/2026orLaw0085.pdf": {"date": "2027-01-01", "title": "ワシントン州とオレゴン州のAIコンパニオン法が施行", "topic_key": "washington-oregon-ai-companion-laws-effective-2027-01"},
-    "https://pandaily.com/xiaomi-robotics-2-embodied-model-20-hour-factory-run": {"date": "2027-01-01", "title": "Xiaomi-Robotics-2を発表", "topic_key": "xiaomi-robotics-2-release"}
+    "https://pandaily.com/xiaomi-robotics-2-embodied-model-20-hour-factory-run": {"date": "2027-01-01", "title": "Xiaomi-Robotics-2を発表", "topic_key": "xiaomi-robotics-2-release"},
+    "https://github.com/openai/math/blob/main/lean/docs/389.md": {
+      "date": "2027-01-02",
+      "title": "OpenAI、大リーマン予想の証明を主張する29部作を公開",
+      "topic_key": "openai-arithmetic-tensor-curve-grh-claim"
+    },
+    "https://github.com/openai/math/tree/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide": {
+      "date": "2027-01-02",
+      "title": "OpenAI、大リーマン予想の証明を主張する29部作を公開",
+      "topic_key": "openai-arithmetic-tensor-curve-grh-claim"
+    },
+    "https://github.com/openai/math/tree/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VII": {
+      "date": "2027-01-02",
+      "title": "OpenAI、大リーマン予想の証明を主張する29部作を公開",
+      "topic_key": "openai-arithmetic-tensor-curve-grh-claim"
+    },
+    "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/GrandRiemannHypothesis.lean": {
+      "date": "2027-01-02",
+      "title": "OpenAI、大リーマン予想の証明を主張する29部作を公開",
+      "topic_key": "openai-arithmetic-tensor-curve-grh-claim"
+    },
+    "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider": {
+      "date": "2027-01-02",
+      "title": "Anthropic、チャット題名の不正対策会社への送信を公表",
+      "topic_key": "anthropic-sift-chat-title-sharing"
+    },
+    "https://unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits": {
+      "date": "2027-01-02",
+      "title": "Anthropic、チャット題名の不正対策会社への送信を公表",
+      "topic_key": "anthropic-sift-chat-title-sharing"
+    },
+    "https://unite.ai/anthropic-discloses-erroneous-sharing-of-claude-data-with-sift": {
+      "date": "2027-01-02",
+      "title": "Anthropic、チャット題名の不正対策会社への送信を公表",
+      "topic_key": "anthropic-sift-chat-title-sharing"
+    },
+    "https://hallattorneys.com/news/anthropic-class-action": {
+      "date": "2027-01-02",
+      "title": "Anthropic、チャット題名の不正対策会社への送信を公表",
+      "topic_key": "anthropic-sift-chat-title-sharing"
+    },
+    "https://chinafactcheck.substack.com/p/china-releases-its-draft-ai-law-full": {
+      "date": "2027-01-02",
+      "title": "中国がAI法案の全文を公開し意見募集",
+      "topic_key": "china-ai-law-draft-full-text-public-comment"
+    },
+    "https://semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord": {
+      "date": "2027-01-02",
+      "title": "米AI合意の8社が外部監査役を確保",
+      "topic_key": "white-house-accord-external-assessors-deadline"
+    },
+    "https://oodaloop.com/briefs/technology/major-ai-labs-hire-outside-safety-auditors-under-voluntary-white-house-accord": {
+      "date": "2027-01-02",
+      "title": "米AI合意の8社が外部監査役を確保",
+      "topic_key": "white-house-accord-external-assessors-deadline"
+    },
+    "https://microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash": {
+      "date": "2027-01-02",
+      "title": "MAI Cyber 2 Flashを3地域で提供開始",
+      "topic_key": "microsoft-mai-cyber-2-flash-mdash-rollout"
+    },
+    "https://huggingface.co/XingChen-AGI/Xing4.1-Flash": {
+      "date": "2027-01-02",
+      "title": "Xing4.1-Flashの重みを公開",
+      "topic_key": "china-telecom-xing4.1-flash-release"
+    },
+    "https://arxiv.org/abs/2612.50941": {
+      "date": "2027-01-02",
+      "title": "15のエージェントベンチマークの欠陥監査",
+      "topic_key": "agent-benchmark-verifier-audit-15"
+    }
   }
 }
