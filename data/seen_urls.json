@@ -6582,6 +6582,51 @@
       "date": "2027-01-02",
       "title": "15のエージェントベンチマークの欠陥監査",
       "topic_key": "agent-benchmark-verifier-audit-15"
+    },
+    "https://alston.com/en/insights/publications/2026/12/ai-automated-decision-making-chatbot-regulations": {
+      "date": "2027-01-03",
+      "title": "カリフォルニア州でチャットボット法AB 1609などが施行",
+      "topic_key": "california-ab1609-sb867-effective-2027-01"
+    },
+    "https://toyassociation.org/PressRoom2/News/2026-News/california-governor-signs-ai-toy-and-chatbot-bills-into-law.aspx": {
+      "date": "2027-01-03",
+      "title": "カリフォルニア州でチャットボット法AB 1609などが施行",
+      "topic_key": "california-ab1609-sb867-effective-2027-01"
+    },
+    "https://billtexts.s3.amazonaws.com/ca/ca-analysishttps-leginfo-legislature-ca-gov-faces-billAnalysisClient-xhtml-bill-id-202520260AB1609-ca-analysis-404104.pdf": {
+      "date": "2027-01-03",
+      "title": "カリフォルニア州でチャットボット法AB 1609などが施行",
+      "topic_key": "california-ab1609-sb867-effective-2027-01"
+    },
+    "https://thenextweb.com/news/claude-chat-titles-lawsuit-anthropic-sift-ramirez": {
+      "date": "2027-01-03",
+      "title": "【続報】Anthropicへの集団訴訟案が3日で4件",
+      "topic_key": "anthropic-sift-chat-title-class-actions"
+    },
+    "https://ai.google.dev/gemini-api/docs/pricing": {
+      "date": "2027-01-03",
+      "title": "Gemini 3.8 Flash・3.6 FlashのAPI料金が2倍に",
+      "topic_key": "gemini-3.8-3.6-flash-price-doubling-2027-01"
+    },
+    "https://arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base": {
+      "date": "2027-01-03",
+      "title": "Arcee「Neo-Flash」「Neo-Lite」基盤モデル公開",
+      "topic_key": "arcee-neo-flash-lite-base-release"
+    },
+    "https://huggingface.co/arcee-ai/Neo-Flash-Base": {
+      "date": "2027-01-03",
+      "title": "Arcee「Neo-Flash」「Neo-Lite」基盤モデル公開",
+      "topic_key": "arcee-neo-flash-lite-base-release"
+    },
+    "https://notebookcheck.net/Grok-5-reaches-the-200-Ultra-plan-Why-you-may-still-have-to-wait.1494450.0.html": {
+      "date": "2027-01-03",
+      "title": "【続報】Grok 5をUltra契約者へ順次提供",
+      "topic_key": "xai-grok-5-beta-ultra-rollout"
+    },
+    "https://arxiv.org/abs/2612.50691": {
+      "date": "2027-01-03",
+      "title": "模擬と実機をまたぐ実験エージェントの研究",
+      "topic_key": "agent-driven-lab-sim-to-real-study"
     }
   }
 }
